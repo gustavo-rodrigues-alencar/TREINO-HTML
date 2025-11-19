@@ -1,0 +1,22 @@
+*{
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+header{
+    font-size: 50px;
+    text-align: center;
+    color: aliceblue;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body{
+    background-color: rgb(159, 224, 224);
+}
+
+img{
+
+    width:10vh;
+    right:10vw;
+}

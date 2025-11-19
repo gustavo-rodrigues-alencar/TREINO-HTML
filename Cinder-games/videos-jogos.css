@@ -1,0 +1,73 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+
+    background-image: url("img/gta\ vice\ city\ pt2.png");
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+}
+
+.fundo2 {
+  background-image: url('img/ea\ madden2.png');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+
+.fundo3 {
+  background-image: url('img/gta\ san\ andreas2.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+}
+
+
+.button1{
+    color: rgb(5, 5, 5);
+    text-decoration: black;
+    background-color: aliceblue;
+    border-radius: 5px;
+    border: none;
+    width: 170px;
+    height: 60px;
+    margin-top: 20px;
+    margin-left: 40px;
+    font-family: "Montserrat", sans-serif;
+    font-size: 25px;
+    
+}
+
+
+
+.container {
+  padding-top: 320px; /* afasta o conteúdo do topo */
+  margin-left: 30px;
+  width: 600px;
+}
+
+.container p {
+  font-size: 18px;   /* só pra deixar o texto legível */
+  color: aliceblue;
+  font-family: "Montserrat", sans-serif;
+}
+
+.button2{
+
+    background-color: none;
+    color: white;
+    margin-left: 10px;
+    background: none;
+    border: none;
+    font-family: "Montserrat", sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
